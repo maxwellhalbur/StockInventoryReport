@@ -13,11 +13,11 @@ from . import PLUGIN_VERSION
 
 class StockInventoryReport(ReportMixin, DataExportMixin, InvenTreePlugin):
 
-    """StockInventoryReport - custom InvenTree plugin."""
+    """Stock Inventory Report - custom InvenTree plugin."""
 
     # Plugin metadata
     TITLE = "Stock Inventory Report"
-    NAME = "StockInventoryReport"
+    NAME = "Stock Inventory Report"
     SLUG = "stock-inventory-report"
     DESCRIPTION = "Export plugin that summarizes stock"
     VERSION = PLUGIN_VERSION

@@ -52,10 +52,10 @@ class StockInventoryReport(ReportMixin, DataExportMixin, InvenTreePlugin):
 
         for item in queryset:
             part = item.part
-            # max_price = part.pricing.overall_max if part.pricing else None
-            max_price = part.pricing if part.pricing else None
-            # price_amount = Decimal(str(max_price.amount)) if max_price is not None else None
-            price_amount = max_price if max_price is not None else None
+            max_price = part.pricing.overall_max if part.pricing else None
+            # max_price = part.pricing if part.pricing else None
+            price_amount = Decimal(str(max_price.amount)) if max_price is not None else None
+            # price_amount = max_price if max_price is not None else None
             location = item.location.name if item.location is not None else None
 
             rows.append({
